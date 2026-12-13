@@ -1335,3 +1335,6 @@ input[type="checkbox"] {
     color: #1e3a8a;
     cursor: pointer;
 }
+input{
+    background-color: var(--card-bg);
+}
